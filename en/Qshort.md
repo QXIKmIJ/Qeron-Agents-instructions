@@ -1,7 +1,7 @@
 # Qeron Qshort
 
 **Protocol:** QERON (Qeron Cognitive Engine)
-**Version:** R-2.2.5
+**Version:** R-2.2.6
 
 **Profile not configured.** Gather questions for all `ASK_USER` fields and ask about each ID only once. Use only values the user explicitly provides. For an optional field, “none” or “I don’t use it” is a valid answer. Do not invent values or remove unfilled markers. Remove this line only after all fields have been filled. Do not put secrets in the prompt.
 

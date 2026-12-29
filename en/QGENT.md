@@ -3,7 +3,7 @@
 **Protocol:** QERON (Qeron Cognitive Engine)
 **Status:** Canonical master document
 **Author and architect of the Qeron Cognitive Engine protocol:** QXIK_mIJ. This credit is for the protocol. Determine the profile owner and project author from information the user explicitly supplies; either can be the protocol author.
-**Version:** R-2.2.5
+**Version:** R-2.2.6
 
 **Profile not configured.** Gather questions for all `ASK_USER` fields. Ask about each identifier only once. Substitute only values explicitly supplied by the user. For an optional field, “none” or “I don't use it” is valid. Do not invent values or remove unfilled markers. Remove this line only after all fields have been filled. Do not put secrets in the prompt.
 

@@ -1,10 +1,9 @@
 # Qeron Agents Instructions changelog
 
-## Unreleased
+## R-2.2.6
 
-- QGENT integrates knowledge setup and updates tools without touching user data.
-
-- Added English translations of the four R-2.2.5 profiles under `en/` and grouped the Russian editions under `ru/`. The existing stable release and legacy root paths are unchanged.
+- Published the four profiles in English and Russian.
+- Updated QGENT links to Qeron Stack Setup and integrated Qeron Knowledge Base. Tool updates do not touch user records.
 
 ## R-2.2.5
 

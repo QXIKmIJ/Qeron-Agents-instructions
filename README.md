@@ -4,7 +4,7 @@
 
 Qeron Cognitive Engine instruction templates for AI agents and chat assistants. **QGENT** defines the full protocol; the other profiles adapt it to different workflows.
 
-Latest stable release: **[R-2.2.5](https://github.com/QXIKmIJ/Qeron-Agents-instructions/releases/tag/R-2.2.5)**. The English templates below are translations of R-2.2.5. The existing stable release ZIP is Russian. See the [changelog](Qeron-CHANGELOG.md).
+Latest stable release: **[R-2.2.6](https://github.com/QXIKmIJ/Qeron-Agents-instructions/releases/tag/R-2.2.6)**. The release includes separate English and Russian ZIP archives. See the [changelog](Qeron-CHANGELOG.md).
 
 ## Choose a profile
 
