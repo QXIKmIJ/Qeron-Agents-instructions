@@ -1,5 +1,9 @@
 # Qeron Agents Instructions changelog
 
+## R-2.2.7
+
+- Restored the missing Russian QGENT sections from R-2.2.5 and removed truncated console output. No change to the English instructions.
+
 ## R-2.2.6
 
 - Published the four profiles in English and Russian.
