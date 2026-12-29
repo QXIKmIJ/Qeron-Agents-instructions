@@ -22,7 +22,7 @@ Latest stable release: **[R-2.2.5](https://github.com/QXIKmIJ/Qeron-Agents-instr
 3. After filling in all fields, remove the “Profile not configured” line. Use a supported instruction setting, a project instruction file, or `AGENTS.md`. Do not overwrite your current instructions without preserving them. If QGENT does not fit, choose a shorter profile or keep QGENT as a separate reference.
 4. Open a new session and check that the profile is active. Knowledge bases and external reporting require separate configuration and access.
 
-QGENT can check for updates to an already installed [Qeron Stack](https://github.com/QXIKmIJ/Qeron-Stack) and hand them off to [Setup](https://github.com/QXIKmIJ/Qeron-Stack/blob/main/setup/qeron-skills-setup/SKILL.md). Profiles check their [stable releases](https://github.com/QXIKmIJ/Qeron-Agents-instructions/releases) at the end of tasks. Automatic application depends on authorization, write access, and an available release in the installed profile's language.
+QGENT can check for updates to an already installed [Qeron Stack](https://github.com/QXIKmIJ/Qeron-Stack) and hand them off to [Setup](https://github.com/QXIKmIJ/Qeron-Stack/blob/main/setup/qeron-stack-setup/SKILL.md). Profiles check their [stable releases](https://github.com/QXIKmIJ/Qeron-Agents-instructions/releases) at the end of tasks. Automatic application depends on authorization, write access, and an available release in the installed profile's language.
 
 The public templates contain no populated user profile. Keep personalized copies separate. **QXIK_mIJ** is the author and architect of Qeron Cognitive Engine. This does not identify the profile owner or the author of their projects.
 
