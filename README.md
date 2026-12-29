@@ -1,6 +1,8 @@
 # Qeron Agents Instructions
 
-Русскоязычные шаблоны инструкций для ИИ-агентов и чат-ассистентов. **QGENT** задаёт общие правила Qeron Cognitive Engine; остальные профили адаптируют их под разные способы работы. Текущая версия: **[R-2.2.3](https://github.com/QXIKmIJ/Qeron-Agents-instructions/releases/tag/R-2.2.3)**.
+Русскоязычные шаблоны инструкций для ИИ-агентов и чат-ассистентов. **QGENT** задаёт общие правила Qeron Cognitive Engine; остальные профили адаптируют их под разные способы работы. Последний стабильный релиз: **[R-2.2.3](https://github.com/QXIKmIJ/Qeron-Agents-instructions/releases/tag/R-2.2.3)**.
+
+В `main` готовится R-2.2.4. QGENT умеет проверять обновления установленного [Qeron Skills Stack](https://github.com/QXIKmIJ/Qeron-Skills-Stack) и передавать их [Setup](https://github.com/QXIKmIJ/Qeron-Skills-Stack/blob/main/setup/qeron-skills-setup/SKILL.md).
 
 ## Какой профиль выбрать
 
