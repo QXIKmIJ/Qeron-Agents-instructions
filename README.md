@@ -1,29 +1,29 @@
 # Qeron Agents Instructions
 
-Русскоязычные шаблоны инструкций для ИИ-агентов и чат-ассистентов. **QGENT** задаёт общие правила Qeron Cognitive Engine; остальные профили адаптируют их под разные способы работы. Последний стабильный релиз: **[R-2.2.5](https://github.com/QXIKmIJ/Qeron-Agents-instructions/releases/tag/R-2.2.5)**.
+[Русская документация](ru/README.md)
 
-QGENT умеет проверять обновления установленного [Qeron Skills Stack](https://github.com/QXIKmIJ/Qeron-Skills-Stack) и передавать их [Setup](https://github.com/QXIKmIJ/Qeron-Skills-Stack/blob/main/setup/qeron-skills-setup/SKILL.md).
+Qeron Cognitive Engine instruction templates for AI agents and chat assistants. **QGENT** defines the full protocol; the other profiles adapt it to different workflows.
 
-## Какой профиль выбрать
+Latest stable release: **[R-2.2.5](https://github.com/QXIKmIJ/Qeron-Agents-instructions/releases/tag/R-2.2.5)**. The English templates below are translations of R-2.2.5. The existing stable release ZIP is Russian. See the [changelog](Qeron-CHANGELOG.md).
 
-| Профиль | Для чего |
+## Choose a profile
+
+| Profile | Purpose |
 | --- | --- |
-| [QGENT](QGENT.md) | Полная спецификация для агента, работающего с кодом, файлами, инструментами и окружением. |
-| [Qchat](Qchat.md) | Исследование, обсуждение идей, сравнение вариантов и планы для исполнителя. |
-| [Qmed](Qmed.md) | Анализ проектов в чате: диагностика, ревью и подготовка заданий агенту с доступом к проекту. |
-| [Qshort](Qshort.md) | Самый короткий профиль из набора: основные правила для компактного поля инструкций. Проверь лимит своего клиента. |
+| [QGENT](en/QGENT.md) | Full specification for an agent working with code, files, tools, and its environment. |
+| [Qchat](en/Qchat.md) | Research, idea exploration, comparison, and plans for an implementation agent. |
+| [Qmed](en/Qmed.md) | Project analysis in chat: diagnosis, review, and task briefs for an agent with project access. |
+| [Qshort](en/Qshort.md) | Core rules for a compact instruction field. Check your client's limit. |
 
-## Настройка
+## Set up a profile
 
-1. Выбери **один** профиль под задачу и сделай локальную копию.
-2. Передай копию агенту и попроси собрать вопросы по полям `{{ASK_USER:...}}`. Один и тот же идентификатор заполняется одним и тем же ответом. Для необязательного поля можно явно указать «не использую» или «нет предпочтений». Не вставляй ключи, пароли и токены.
-3. Когда все поля заполнены, убери строку «Профиль не настроен» и добавь копию через поддерживаемый клиентом способ: например, в инструкции проекта, пользовательский промпт или `AGENTS.md`. Не перезаписывай существующие инструкции вслепую. Если полный QGENT не помещается, используй более короткий профиль или держи полный текст отдельным справочником.
-4. Открой новую сессию и проверь, что профиль применяется. База знаний и внешние отчёты требуют отдельной настройки и доступа: один текст их не подключает.
+1. Choose **one** profile for your workflow and make a local copy. [Russian profiles](ru/README.md) are available separately.
+2. Ask your agent to collect the answers for every `{{ASK_USER:...}}` marker. Give the same answer for each occurrence of an identifier. For optional fields you can explicitly say “not used” or “no preference.” Do not add tokens, passwords, or keys.
+3. After filling in all fields, remove the “Profile not configured” line. Use a supported instruction setting, a project instruction file, or `AGENTS.md`. Do not overwrite your current instructions without preserving them. If QGENT does not fit, choose a shorter profile or keep QGENT as a separate reference.
+4. Open a new session and check that the profile is active. Knowledge bases and external reporting require separate configuration and access.
 
-В конце задачи профиль может проверить [стабильные релизы](https://github.com/QXIKmIJ/Qeron-Agents-instructions/releases). Автоматическая установка зависит от настроенного разрешения и доступа к записи.
+QGENT can check for updates to an already installed [Qeron Skills Stack](https://github.com/QXIKmIJ/Qeron-Skills-Stack) and hand them off to [Setup](https://github.com/QXIKmIJ/Qeron-Skills-Stack/blob/main/setup/qeron-skills-setup/SKILL.md). Profiles check their [stable releases](https://github.com/QXIKmIJ/Qeron-Agents-instructions/releases) at the end of tasks. Automatic application depends on authorization, write access, and an available release in the installed profile's language.
 
-Сейчас здесь только русские шаблоны. Публичные шаблоны не содержат заполненного личного профиля; храни свою настройку отдельно.
+The public templates contain no populated user profile. Keep personalized copies separate. **QXIK_mIJ** is the author and architect of Qeron Cognitive Engine. This does not identify the profile owner or the author of their projects.
 
-Автор и архитектор **протокола Qeron Cognitive Engine**: **QXIK_mIJ**. Авторство протокола не определяет владельца профиля или авторов его проектов.
-
-Лицензия: [Apache 2.0](LICENSE).
+[Apache 2.0](LICENSE).

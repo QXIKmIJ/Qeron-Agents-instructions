@@ -1,15 +1,19 @@
-# История версий Qeron Agents Instructions
+# Qeron Agents Instructions changelog
+
+## Unreleased
+
+- Added English translations of the four R-2.2.5 profiles under `en/` and grouped the Russian editions under `ru/`. The existing stable release and legacy root paths are unchanged.
 
 ## R-2.2.5
 
-- QGENT и Qmed проверяют доступные скиллы перед средними и крупными задачами и применяют подходящие без отдельной просьбы. В Qchat это необязательно и относится только к крупным задачам. Qshort без изменений.
+- QGENT and Qmed check for available skills before medium and large tasks and use relevant skills without being asked. In Qchat this is optional and applies only to large tasks. Qshort behavior is unchanged.
 
 ## R-2.2.4
 
-- Проверки обновлений профиля и стека молчат, когда новых версий нет, и кратко сообщают о сбое проверки.
-- В QGENT добавлена отдельная проверка обновлений уже установленного Qeron Skills Stack в конце задачи. Применение передаётся Setup в режиме update и не расширяет разрешения или набор MCP.
-- Версии русских профилей синхронизированы. Пользовательские формулировки автообновления самих промптов сохранены.
+- Profile and stack update checks stay silent when there is no newer version and briefly report an unsuccessful check.
+- QGENT checks the installed Qeron Skills Stack for updates at the end of tasks. Setup applies updates in update mode without expanding permissions or adding MCP servers.
+- Synchronized the Russian profile versions. Preserved the user's wording for profile auto-updates.
 
 ## R-2.2.3
 
-- Добавлена проверка обновлений профиля в конце задачи. Стабильный релиз содержит четыре русских профиля.
+- Added an end-of-task profile update check. The stable release includes four Russian profiles.
